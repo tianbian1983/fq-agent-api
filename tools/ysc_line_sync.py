@@ -263,6 +263,20 @@ def main():
         flag = "OK " if r["valid"] else "FAIL"
         print(f"  [{flag}] {r['name']:<22} {r['http']:>3} {r['ms']:>5}ms  {r['note']}")
 
+    # 自检自有镜像在 Gitee raw 上是否被风控拦截（451），避免本地测活全绿但影视仓拉取不到
+    base = cfg.get("repo_raw_base", "").rstrip("/")
+    mirrors = sorted(lines_dir.glob("line_*.json")) if lines_dir.is_dir() else []
+    if base and mirrors:
+        bad_mirrors = []
+        for p in mirrors:
+            r = fetch(f"{base}/lines/{p.name}", opener, timeout)
+            if not r["ok"]:
+                bad_mirrors.append((p.name, r["status"]))
+        if bad_mirrors:
+            print(f"⚠ 自有镜像 Gitee raw 异常 {len(bad_mirrors)}/{len(mirrors)}：{bad_mirrors}")
+        else:
+            print(f"自有镜像 Gitee raw 自检：{len(mirrors)}/{len(mirrors)} 全部可用")
+
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     report = {
         "updated": now,
@@ -288,9 +302,12 @@ def main():
             slug = f"line_{idx:02d}"
             slug_map[r["url"]] = f"{cfg['repo_raw_base']}/lines/{slug}.json"
             data = r["data"]
-            # 统一注入直播源 + 站点名替换（urls 子仓不含 lives，跳过）
+            # 统一注入直播源 + 首页标题固定为「蔡家影视」+ 站点名替换（urls 子仓不含 lives，跳过）
             if "sites" in data:
                 data["lives"] = lives
+                first_name = cfg.get("first_site_name", "蔡家影视")
+                if data["sites"]:
+                    data["sites"][0]["name"] = first_name
                 rules = cfg.get("site_name_replace", {})
                 if rules:
                     for site in data["sites"]:
@@ -299,8 +316,9 @@ def main():
                             if key in name:
                                 site["name"] = val
                                 break
+            # ensure_ascii=True：中文转成 \uXXXX，解析结果完全一致，且避开 Gitee raw 的内容风控 451
             (lines_dir / f"{slug}.json").write_text(
-                json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps(data, ensure_ascii=True, indent=2), encoding="utf-8"
             )
             r["mirror"] = slug_map[r["url"]]
 
@@ -312,12 +330,12 @@ def main():
                 if mirror:
                     out_urls.append({"url": mirror, "name": it["name"]})
             (repo / fname).write_text(
-                json.dumps({"urls": out_urls}, ensure_ascii=False, indent=2), encoding="utf-8"
+                json.dumps({"urls": out_urls}, ensure_ascii=True, indent=2), encoding="utf-8"
             )
             print(f"生成 {fname}：{len(out_urls)} 条可用线路")
 
         (repo / "status.json").write_text(
-            json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+            json.dumps(report, ensure_ascii=True, indent=2), encoding="utf-8"
         )
         md = [
             "# 蔡家影视线路测活报告",

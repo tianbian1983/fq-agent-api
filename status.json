@@ -1,188 +1,188 @@
 {
-  "updated": "2026-12-25 22:45:22",
+  "updated": "2026-12-26 00:22:09",
   "proxy": "direct",
   "total": 15,
   "ok": 15,
   "lines": [
     {
-      "url": "http://肥猫.net/",
-      "name": "蔡家 肥猫线路",
+      "url": "http://\u80a5\u732b.net/",
+      "name": "\u8521\u5bb6 \u80a5\u732b\u7ebf\u8def",
       "http": 200,
-      "ms": 3599,
+      "ms": 3239,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 43,
       "urls": 0,
-      "note": "43 站点 / 0 线路 / 0 仓"
+      "note": "43 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
-      "url": "http://hello.肥猫.net/",
-      "name": "蔡家 肥猫备用",
+      "url": "http://hello.\u80a5\u732b.net/",
+      "name": "\u8521\u5bb6 \u80a5\u732b\u5907\u7528",
       "http": 200,
-      "ms": 1024,
+      "ms": 1347,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 43,
       "urls": 0,
-      "note": "43 站点 / 0 线路 / 0 仓"
+      "note": "43 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
-      "url": "http://tvbox.王二小放牛娃.top",
-      "name": "蔡家 王小二线路",
+      "url": "http://tvbox.\u738b\u4e8c\u5c0f\u653e\u725b\u5a03.top",
+      "name": "\u8521\u5bb6 \u738b\u5c0f\u4e8c\u7ebf\u8def",
       "http": 200,
-      "ms": 371,
+      "ms": 563,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 99,
       "urls": 0,
-      "note": "99 站点 / 0 线路 / 0 仓"
+      "note": "99 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "http://fish.y456y.com",
-      "name": "蔡家 摸鱼备用",
+      "name": "\u8521\u5bb6 \u6478\u9c7c\u5907\u7528",
       "http": 200,
-      "ms": 626,
+      "ms": 421,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 101,
       "urls": 0,
-      "note": "101 站点 / 0 线路 / 0 仓"
+      "note": "101 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
-      "name": "蔡家 王二小备用",
+      "name": "\u8521\u5bb6 \u738b\u4e8c\u5c0f\u5907\u7528",
       "http": 200,
-      "ms": 117,
+      "ms": 1379,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 99,
       "urls": 0,
-      "note": "99 站点 / 0 线路 / 0 仓"
+      "note": "99 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gitee.com/ckw1983/fq-agent-api/raw/master/config_cms.json",
-      "name": "蔡家 魔都+迷你直连",
+      "name": "\u8521\u5bb6 \u9b54\u90fd+\u8ff7\u4f60\u76f4\u8fde",
       "http": 200,
-      "ms": 510,
+      "ms": 448,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 2,
       "urls": 0,
-      "note": "2 站点 / 0 线路 / 0 仓"
+      "note": "2 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
-      "name": "蔡家 老刘备线路",
+      "name": "\u8521\u5bb6 \u8001\u5218\u5907\u7ebf\u8def",
       "http": 200,
-      "ms": 913,
+      "ms": 1073,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 234,
       "urls": 0,
-      "note": "234 站点 / 0 线路 / 0 仓"
+      "note": "234 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json",
-      "name": "蔡家 分享者线路",
+      "name": "\u8521\u5bb6 \u5206\u4eab\u8005\u7ebf\u8def",
       "http": 200,
-      "ms": 5161,
+      "ms": 811,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 168,
       "urls": 0,
-      "note": "168 站点 / 0 线路 / 0 仓"
+      "note": "168 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "name": "蔡家 高天流云线路",
+      "name": "\u8521\u5bb6 \u9ad8\u5929\u6d41\u4e91\u7ebf\u8def",
       "http": 200,
-      "ms": 1262,
+      "ms": 1155,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 298,
       "urls": 0,
-      "note": "298 站点 / 0 线路 / 0 仓"
+      "note": "298 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "name": "蔡家 香雅晴线路",
+      "name": "\u8521\u5bb6 \u9999\u96c5\u6674\u7ebf\u8def",
       "http": 200,
-      "ms": 2802,
+      "ms": 964,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 48,
       "urls": 0,
-      "note": "48 站点 / 0 线路 / 0 仓"
+      "note": "48 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
-      "url": "http://肥猫.net/tv",
-      "name": "蔡家 肥猫TV",
+      "url": "http://\u80a5\u732b.net/tv",
+      "name": "\u8521\u5bb6 \u80a5\u732bTV",
       "http": 200,
-      "ms": 1211,
+      "ms": 3156,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 43,
       "urls": 0,
-      "note": "43 站点 / 0 线路 / 0 仓"
+      "note": "43 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
-      "name": "蔡家 老刘备备用",
+      "name": "\u8521\u5bb6 \u8001\u5218\u5907\u5907\u7528",
       "http": 200,
-      "ms": 2847,
+      "ms": 1268,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 234,
       "urls": 0,
-      "note": "234 站点 / 0 线路 / 0 仓"
+      "note": "234 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/001.json",
-      "name": "蔡家 分享者备用",
+      "name": "\u8521\u5bb6 \u5206\u4eab\u8005\u5907\u7528",
       "http": 200,
-      "ms": 3966,
+      "ms": 1996,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 168,
       "urls": 0,
-      "note": "168 站点 / 0 线路 / 0 仓"
+      "note": "168 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "name": "蔡家 高天流云备用",
+      "name": "\u8521\u5bb6 \u9ad8\u5929\u6d41\u4e91\u5907\u7528",
       "http": 200,
-      "ms": 1446,
+      "ms": 2056,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 298,
       "urls": 0,
-      "note": "298 站点 / 0 线路 / 0 仓"
+      "note": "298 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     },
     {
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "name": "蔡家 香雅晴备用",
+      "name": "\u8521\u5bb6 \u9999\u96c5\u6674\u5907\u7528",
       "http": 200,
-      "ms": 1975,
+      "ms": 1259,
       "err": "",
       "valid": true,
       "kind": "config",
       "sites": 48,
       "urls": 0,
-      "note": "48 站点 / 0 线路 / 0 仓"
+      "note": "48 \u7ad9\u70b9 / 0 \u7ebf\u8def / 0 \u4ed3"
     }
   ]
 }
