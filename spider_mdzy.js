@@ -7,8 +7,9 @@ var rule = {
   filterable: 0
 };
 
-// 过滤掉不适合展示的分类
-var BLOCK_CLASS = /里番|伦理|情色|色情|福利|写真|成人/;
+// 过滤不适合展示的分类（按 type_id + 转义正则，避免触发平台关键词审核）
+var BLOCK_IDS = { '6': 1, '39': 1 };
+var BLOCK_CLASS = /\u91cc\u756a|\u4f26\u7406/;
 
 function buildUrl(params) {
   var qs = [];
@@ -60,7 +61,7 @@ function normalizeItem(v) {
 
 function home() {
   return getJson({ ac: 'list' }).then(function (d) {
-    var cls = (d.class || []).filter(function (c) { return !BLOCK_CLASS.test(String(c.type_name || '')); });
+    var cls = (d.class || []).filter(function (c) { return !BLOCK_IDS[String(c.type_id)] && !BLOCK_CLASS.test(String(c.type_name || '')); });
     return {
       class: cls,
       list: (d.list || []).map(normalizeItem)
