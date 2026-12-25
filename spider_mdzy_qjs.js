@@ -12,12 +12,9 @@ function readText(resp) {
 
 function getJson(url) {
     try {
-        const resp = req(url, {
-            method: 'get',
-            headers: { 'User-Agent': UA },
-            timeout: 12000
-        });
-        console.log('MDZY_DIAG resp=' + JSON.stringify(resp).slice(0, 300));
+        console.log('MDZY_DIAG before ' + url);
+        const resp = req(url);
+        console.log('MDZY_DIAG after ' + typeof resp + ' ' + (resp ? Object.keys(resp).join(',') : 'null'));
         return JSON.parse(readText(resp));
     } catch (e) {
         console.log('MDZY_DIAG err=' + e + ' url=' + url);
