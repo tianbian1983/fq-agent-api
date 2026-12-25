@@ -12,12 +12,9 @@ function readText(resp) {
 
 function getJson(url) {
     try {
-        console.log('MDZY_DIAG before ' + url);
         const resp = req(url);
-        console.log('MDZY_DIAG after ' + typeof resp + ' ' + (resp ? Object.keys(resp).join(',') : 'null'));
         return JSON.parse(readText(resp));
     } catch (e) {
-        console.log('MDZY_DIAG err=' + e + ' url=' + url);
         return {};
     }
 }
@@ -48,7 +45,6 @@ function pageCount(d) {
 }
 
 export function __jsEvalReturn() {
-    throw new Error("MDZY_DIAG_MARKER_LOADED");
     return {
         init: function (ctx, extend) {
             // no init work needed
