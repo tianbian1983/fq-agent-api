@@ -1,0 +1,7 @@
+{
+  "storeHouse": [
+    {"sourceName": "💚 我的优选仓🍭直连可用🍭", "sourceUrl": "https://gitee.com/ckw1983/fq-agent-api/raw/master/my_best.json"},
+    {"sourceName": "💛 我的聚合仓🍭全网线路🍭", "sourceUrl": "https://gitee.com/ckw1983/fq-agent-api/raw/master/my_all.json"},
+    {"sourceName": "💜 我的保底仓🍭魔都迷你🍭", "sourceUrl": "https://gitee.com/ckw1983/fq-agent-api/raw/master/config_cms.json"}
+  ]
+}

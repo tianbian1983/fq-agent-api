@@ -1,50 +1,53 @@
-# 影视仓自用接口 · 苹果CMS 资源站
+# 我的影视仓多仓接口
 
-个人学习自测用的影视仓 / TVBox 接口配置。
+按「多仓（storeHouse）+ 线路集合（urls）」格式整理的个人影视仓配置，类似 `wx.json` 的组织方式，但仓库与线路由自己维护、逐条探活筛选。
 
-## 配置地址（直接填进影视仓「配置地址」）
+## 主配置地址（填进影视仓「配置地址」）
 
-- **type 1 直连（已实测可用）**
-  `https://gitee.com/ckw1983/fq-agent-api/raw/master/config_cms.json`
-  （内含两个站点：`魔都资源`、`迷你资源`，左上角/「线路切换」可切换）
+```
+https://gitee.com/ckw1983/fq-agent-api/raw/master/my_store.json
+```
 
-已在雷电模拟器 影视仓 6.2.5 实测：首页出海报、分类可切、详情页正常、第 01 集 m3u8 可播放。
+结构：
+
+```
+my_store.json  (storeHouse: 3 个仓库入口)
+├── 💚 我的优选仓  -> my_best.json   (10 条实测可用线路)
+├── 💛 我的聚合仓  -> my_all.json    (15 条线路，含 gh-proxy 双镜像)
+└── 💜 我的保底仓  -> config_cms.json (魔都资源 + 迷你资源 type 1 直连)
+```
+
+每个子仓是 `{"urls":[{"url":"...","name":"..."}]}`，点开后即可逐条选择线路。
 
 ## 重要：影视仓首页设置
 
-导入配置后，如果首页仍然显示旧的「豆瓣热播」海报或一直缓冲，请到影视仓 **设置 → 首页推荐** 选择 **「站点推荐」**（不要选「豆瓣热播」）。
-「豆瓣热播」是影视仓自带的豆瓣榜单数据，会覆盖接口的首页推荐列表，但分类页仍可能正常。
+导入配置后，如果首页仍显示旧的「豆瓣热播」海报或一直缓冲，请到 **设置 → 首页推荐** 选 **「站点推荐」**（不要选「豆瓣热播」；那是影视仓自带豆瓣榜单，会覆盖接口首页列表）。
 
-导入入口：主界面 **配置** → 填入「输入名字」和「输入推送链接」（即上面的配置地址）→ 确定。
+导入入口：主界面 **配置** → 填「输入名字」与「输入推送链接」（上面的主配置地址）→ 确定。
 
-## 为什么换了资源站
+## 线路筛选说明（Windows 直连实测，不走代理）
 
-之前用的非凡资源 `cj.ffzyapi.com` 在本机网络下被 DNS 污染（解析到 `128.242.250.148` / `face:b00c::` 假地址），直连必超时，影视仓一直缓冲进不去。现在换成直连可达的站点：
-
-| 站点 | 接口 | 说明 |
+| 线路 | 状态 | 说明 |
 |---|---|---|
-| 魔都资源 | `https://www.mdzyapi.com/api.php/provide/vod/` | 播放地址是直链 m3u8，可正常播放；"连续剧""电影"等父分类为空是资源站自身结构，点子分类（动作片、国产剧…）有数据 |
-| 迷你资源 | `https://qp.69mini.com/api.php/provide/vod/` | 响应快、7 个分类都有数据；播放地址是 `PAN1-` 加密串，可能需影视仓的网盘解析器 |
+| 肥猫 `肥猫.net` / `hello.肥猫.net` / `/tv` | 可用 | 返回合法 JSON 配置 |
+| 王二小 `tvbox.王二小放牛娃.top` | 可用 | 返回 JSON（Content-Type 误标为 html） |
+| `fish.y456y.com`、`9280.kstore.vip/newwex.json` | 可用 | 返回合法 JSON 配置 |
+| 老刘备 / 分享者 / 高天流云 / 香雅晴 | 可用 | 经 `gh-proxy.org` / `gh-proxy.com` 镜像，双镜像都通 |
+| 魔都资源 `www.mdzyapi.com`、迷你资源 `qp.69mini.com` | 可用 | type 1 苹果CMS 直连，已在雷电模拟器影视仓 6.2.5 实测首页/详情/播放 |
+| 饭太硬 `www.饭太硬.net/tv`、`fty.888484.xyz/tv` | 剔除 | 返回 JPEG 假图，不是配置 |
+| 摸鱼 `我不是.摸鱼儿.cc`、`我不是.摸鱼儿.top` | 剔除 | DNS 解析失败 / 连接重置 |
+| 儿童专线 `jihulab.com/.../ymshaoer` | 剔除 | 返回 PNG 图片 |
+| `home.jundie.top:81/top98.json` | 剔除 | 直连超时 |
 
-## 文件说明
+## 文件清单
 
 | 文件 | 说明 |
 |---|---|
-| `config_cms.json` | type 1 直连配置（魔都资源 + 迷你资源），**唯一推荐给影视仓使用的配置** |
-| `spider_mdzy.js` | drpy 风格 JS 爬虫（home / homeVod / category / detail / search / play），供 fq-agent / Node 调试与后续改写，不直接填进影视仓 |
-| `spider_mdzy_qjs.js` | 按影视仓 QuickJS（catvod `__jsEvalReturn`）格式改写的爬虫源码，**尚未在该版本影视仓跑通**，仅作开发参考 |
+| `my_store.json` | **主配置**（storeHouse 多仓入口） |
+| `my_best.json` | 优选仓 `urls` 线路集合 |
+| `my_all.json` | 聚合仓 `urls` 线路集合（含备用镜像） |
+| `config_cms.json` | 保底仓，魔都资源 + 迷你资源 type 1 直连 |
+| `spider_mdzy.js` | drpy 风格魔都爬虫源码，供 fq-agent / Node 调试 |
+| `spider_mdzy_qjs.js` | QuickJS 格式爬虫源码，尚未在该版本影视仓跑通，仅开发参考 |
 
-## 本机自测
-
-```bat
-cd /d D:\ai\fq-agent\workspace
-node ..\jsrun\run.js spider_mdzy.js home
-node ..\jsrun\run.js spider_mdzy.js category "10" 1
-node ..\jsrun\run.js spider_mdzy.js search "庆余年" 1
-node ..\jsrun\run.js spider_mdzy.js detail "1"
-```
-
-## 已知限制
-
-- 魔都资源部分父分类（连续剧、电影）为空，需点子分类；接口响应约 1–4 秒。
-- 仅个人学习自测使用，请勿公开分发内容或商用；资源站接口随时可能失效或改版。
+> 仅个人学习自测使用，请勿公开分发内容或商用；第三方线路随时可能失效或改版。
