@@ -343,15 +343,18 @@ def main():
             p = subprocess.run(["git", "status", "--porcelain"], cwd=repo,
                                capture_output=True, text=True, check=True)
             if p.stdout.strip():
-                subprocess.run(["git", "commit", "-m", msg], cwd=repo, check=True)
+                # Gitee Go 云端是 detached HEAD，且可能没有配置 git 身份，因此显式指定并推送 HEAD:master
+                subprocess.run(["git", "-c", "user.name=caijia-bot",
+                                "-c", "user.email=caijia-bot@local",
+                                "commit", "-m", msg], cwd=repo, check=True)
                 token = os.environ.get("GITEE_TOKEN", "")
                 remote = subprocess.run(["git", "remote", "get-url", "origin"], cwd=repo,
                                         capture_output=True, text=True, check=True).stdout.strip()
                 if token and remote.startswith("https://gitee.com/"):
                     auth_remote = remote.replace("https://gitee.com/", f"https://oauth2:{token}@gitee.com/", 1)
-                    subprocess.run(["git", "push", auth_remote, "master"], cwd=repo, check=True)
+                    subprocess.run(["git", "push", auth_remote, "HEAD:master"], cwd=repo, check=True)
                 else:
-                    subprocess.run(["git", "push", "origin", "master"], cwd=repo, check=True)
+                    subprocess.run(["git", "push", "origin", "HEAD:master"], cwd=repo, check=True)
                 print("已推送到 Gitee")
             else:
                 print("无变更，无需推送")
