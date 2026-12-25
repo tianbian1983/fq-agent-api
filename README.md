@@ -38,10 +38,20 @@ python ysc_line_sync.py --update --push     :: 拉取+测活+更新镜像并推�
 ysc_sync.bat                                :: 一键执行 --update --push
 ```
 
-加 Windows 计划任务每天自动跑（示例，每天 06:00）：
+### 云端定时（Gitee Go，已配好，无需电脑开机）
+
+仓库已提交 `.workflow/CaijiaLineSync.yml`，定时表达式 `0 2 ? * 2` = **每周一凌晨 2:00**，在云端运行 `tools/ysc_line_sync.py --update --push --proxy none`。
+
+首次使用需在 Gitee 网页做两步：
+1. 打开 <https://gitee.com/ckw1983/fq-agent-api/gitee_go>，点「开通 Gitee Go」（社区版免费，需绑定手机号）；
+2. 在 Gitee Go「全局参数」新增 `GITEE_TOKEN`，值为你的 Gitee 私人令牌（供云端自动 push 回仓库）。
+
+之后无需电脑开机，到点自动拉取测活并更新线路与报告。
+
+### 本地定时（可选兜底）
 
 ```bat
-schtasks /Create /TN "蔡家影视线路测活" /TR "\"D:\ai\fq-agent\tools\ysc_sync.bat\"" /SC DAILY /ST 06:00 /F
+schtasks /Create /TN "蔡家影视线路测活" /TR "\"D:\ai\fq-agent\tools\ysc_sync.bat\"" /SC WEEKLY /D MON /ST 02:00 /F
 ```
 
 测活报告：<https://gitee.com/ckw1983/fq-agent-api/raw/master/status.md>
