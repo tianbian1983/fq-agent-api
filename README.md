@@ -41,13 +41,13 @@ ysc_sync.bat                                :: 一键执行 --update --push
 
 ### 云端定时（Gitee Go，已配好，无需电脑开机）
 
-仓库已提交 `.workflow/CaijiaLineSync.yml`，定时表达式 `0 0 2 ? * 2`（6 段：秒 分 时 日 月 周，周 1=周日 / 2=周一）= **每周一凌晨 02:00:00**，在云端运行 `GITEE_TOKEN=$CAIJIA_GITEE_TOKEN python3 tools/ysc_line_sync.py --update --push --proxy none`。
+仓库已提交 `.workflow/CaijiaLineSync.yml`，定时表达式 `0 0 2 ? * 2`（6 段：秒 分 时 日 月 周，周 1=周日 / 2=周一）= **每周一凌晨 02:00:00**，在云端运行 `GITEE_TOKEN="${CAIJIA_GITEE_TOKEN}" python3 tools/ysc_line_sync.py --update --push --proxy none`。
 
-Gitee Go 已在网页开通，流水线 `蔡家影视线路自动拉取测活（每周一 02:00）` 显示「解析成功」；Gitee Go「通用变量」已配置 `CAIJIA_GITEE_TOKEN`（因 `GITEE_` 为系统保留前缀，不能自建同名变量），流水线命令再把它映射为脚本读取的 `GITEE_TOKEN`，供云端自动 push 回仓库。
+Gitee Go 已在网页开通并**实测通过**（构建 #6 成功推送 `Auto sync lines ... (15/15 ok)`），采用与 `kewen` 相同的已验证模板：`strategy: fast`、`pythonVersion: '3.11'`、`commands: |` 块标量，并通过 `ref_variable: [CAIJIA_GITEE_TOKEN]` 关联 Gitee Go「通用变量」中的私人令牌（因 `GITEE_` 为系统保留前缀，不能自建同名变量），命令内再映射为脚本读取的 `GITEE_TOKEN`。
 
-> 注意：截至 2026-12-26，Gitee Go 云端构建机在代码检出后会出现启动失败或长时间卡住（连 `echo` 都没执行），属于 Gitee 云端运行器问题；流水线配置与定时表达式本身已验证有效。因此**当前实际生效的是下面的本地 Windows 定时任务**，云端可在 Gitee 运行器恢复后手工点「执行」重新验证。
+之后无需电脑开机，到点自动拉取测活并更新线路与报告，也可在 Gitee Go「流水线」页手工点「运行」立即测一次。
 
-### 本地定时（当前生效）
+### 本地定时（可选兜底）
 
 ```bat
 schtasks /Create /TN "蔡家影视线路测活" /TR "\"D:\ai\fq-agent\tools\ysc_sync.bat\"" /SC WEEKLY /D MON /ST 02:00 /F
