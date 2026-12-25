@@ -1,0 +1,4 @@
+*.txt -text
+*.m3u -text
+*.json -text
+*.md -text
