@@ -19,6 +19,13 @@ my_store.json  (storeHouse: 3 个仓库入口)
 
 每个子仓是 `{"urls":[{"url":"...","name":"..."}]}`，点开后即可逐条选择线路。
 
+## 自定义名称
+
+- 主页面左上角标题：**蔡家影视**（来自 `caijia_wang2xiao.json` 的 `sites[0].name`，已把原 `🐮【免费分享】🐮` 替换）。
+- 线路列表中的「**蔡家 王小二线路**」即原王二小线路，指向本仓库自托管的 `caijia_wang2xiao.json`；「🐟我的┃王二小备用」指向同内容的 `caijia_wang2xiao_backup.json`，切换后左上角同样是「蔡家影视」。
+
+> 操作提示：影视仓是 TV 焦点界面，线路点一下只是移动焦点，需再按一次确认（或连点两次）才真正切换生效。
+
 ## 重要：影视仓首页设置
 
 导入配置后，如果首页仍显示旧的「豆瓣热播」海报或一直缓冲，请到 **设置 → 首页推荐** 选 **「站点推荐」**（不要选「豆瓣热播」；那是影视仓自带豆瓣榜单，会覆盖接口首页列表）。
@@ -47,6 +54,8 @@ my_store.json  (storeHouse: 3 个仓库入口)
 | `my_best.json` | 优选仓 `urls` 线路集合 |
 | `my_all.json` | 聚合仓 `urls` 线路集合（含备用镜像） |
 | `config_cms.json` | 保底仓，魔都资源 + 迷你资源 type 1 直连 |
+| `caijia_wang2xiao.json` | 「蔡家 王小二线路」自托管配置，首页标题「蔡家影视」 |
+| `caijia_wang2xiao_backup.json` | 「王二小备用」自托管配置，首页标题同为「蔡家影视」 |
 | `spider_mdzy.js` | drpy 风格魔都爬虫源码，供 fq-agent / Node 调试 |
 | `spider_mdzy_qjs.js` | QuickJS 格式爬虫源码，尚未在该版本影视仓跑通，仅开发参考 |
 
