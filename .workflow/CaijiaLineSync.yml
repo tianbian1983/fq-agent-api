@@ -1,22 +1,38 @@
+# Gitee Go 云端定时流水线：每周一凌晨 02:00 拉取测活影视仓线路并推送 Gitee
+# 需在 Gitee Go 页面「通用变量」中新增 CAIJIA_GITEE_TOKEN（私人令牌）
 version: '1.0'
 name: caijia-line-sync
 displayName: 蔡家影视线路自动拉取测活（每周一 02:00）
 
+variables:
+  REPO_RAW_BASE: https://gitee.com/ckw1983/fq-agent-api/raw/master
+
+# 关联项目「通用变量」中的 CAIJIA_GITEE_TOKEN，流水线才会替换为真实值
+ref_variable:
+  - CAIJIA_GITEE_TOKEN
+
 triggers:
+  trigger: auto
   schedule:
-    # 秒 分 时 日 月 星期（1=周日, 2=周一）；0 0 2 ? * 2 = 每周一 02:00
+    # Quartz 6 段式：秒 分 时 日 月 周（1=周日, 2=周一）；已实测按北京时间执行，0 0 2 ? * 2 = 每周一凌晨 2 点
     - cron: '0 0 2 ? * 2'
 
 stages:
-  - stage:
-    name: sync
+  - stage: sync
     displayName: 拉取测活并更新线路
-    strategy: naturally
+    strategy: fast
     trigger: auto
     steps:
       - step: build@python
         name: sync_lines
         displayName: 自动拉取测活并推送 Gitee
-        pythonVersion: 3.9
+        pythonVersion: '3.11'
         commands:
-          - GITEE_TOKEN=$CAIJIA_GITEE_TOKEN python3 tools/ysc_line_sync.py --update --push --proxy none
+          - |
+            export GITEE_TOKEN="${CAIJIA_GITEE_TOKEN}"
+            export REPO_RAW_BASE='${REPO_RAW_BASE}'
+            if [ -z "$GITEE_TOKEN" ]; then
+              echo 'ERROR: please add CAIJIA_GITEE_TOKEN in Gitee Go'
+              exit 1
+            fi
+            python3 tools/ysc_line_sync.py --update --push --proxy none
