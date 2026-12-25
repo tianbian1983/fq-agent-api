@@ -1,0 +1,40 @@
+name: Weekly line sync (GitHub independent, Monday 02:10 CST)
+on:
+  schedule:
+    # GitHub Actions cron is UTC; Sunday 18:10 UTC = Monday 02:10 Beijing (10 min after Gitee Go, fully independent)
+    - cron: '10 18 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pull upstream lines, probe, rebuild GitHub mirrors
+        run: |
+          python3 tools/ysc_line_sync.py --update --proxy none --config tools/lines_config_github.json
+          python3 - <<'PY'
+          from pathlib import Path
+          src = Path('my_store.json').read_text(encoding='utf-8')
+          dst = src.replace('https://gitee.com/ckw1983/fq-agent-api/raw/master',
+                            'https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master')
+          Path('my_store_gh.json').write_text(dst, encoding='utf-8')
+          PY
+          git config user.name caijia-bot
+          git config user.email caijia-bot@users.noreply.github.com
+          git add -A
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "Auto sync lines (GitHub independent) $(date -u '+%Y-%m-%d %H:%M:%S')"
+            git push origin master
+          fi
