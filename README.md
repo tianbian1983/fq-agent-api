@@ -12,9 +12,9 @@ https://gitee.com/ckw1983/fq-agent-api/raw/master/my_store.json
 
 ```
 my_store.json  (storeHouse: 3 个仓库入口)
-├── 💚 我的优选仓  -> my_best.json   (10 条实测可用线路)
-├── 💛 我的聚合仓  -> my_all.json    (15 条线路，含 gh-proxy 双镜像)
-└── 💜 我的保底仓  -> config_cms.json (魔都资源 + 迷你资源 type 1 直连)
+├── 💚 蔡家优选仓  -> my_best.json   (10 条实测可用线路)
+├── 💛 蔡家聚合仓  -> my_all.json    (15 条线路，含 gh-proxy 双镜像)
+└── 💜 蔡家保底仓  -> config_cms.json (魔都资源 + 迷你资源 type 1 直连)
 ```
 
 每个子仓是 `{"urls":[{"url":"...","name":"..."}]}`，点开后即可逐条选择线路。
@@ -22,7 +22,7 @@ my_store.json  (storeHouse: 3 个仓库入口)
 ## 自定义名称
 
 - 主页面左上角标题：**蔡家影视**（来自 `caijia_wang2xiao.json` 的 `sites[0].name`，已把原 `🐮【免费分享】🐮` 替换）。
-- 线路列表中的「**蔡家 王小二线路**」即原王二小线路，指向本仓库自托管的 `caijia_wang2xiao.json`；「🐟我的┃王二小备用」指向同内容的 `caijia_wang2xiao_backup.json`，切换后左上角同样是「蔡家影视」。
+- 线路列表中的「**蔡家 王小二线路**」即原王二小线路，指向本仓库自托管的 `caijia_wang2xiao.json`；「蔡家 王二小备用」指向同内容的 `caijia_wang2xiao_backup.json`，切换后左上角同样是「蔡家影视」。
 
 > 操作提示：影视仓是 TV 焦点界面，线路点一下只是移动焦点，需再按一次确认（或连点两次）才真正切换生效。
 
