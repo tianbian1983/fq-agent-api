@@ -4,9 +4,16 @@
 
 ## 主配置地址（填进影视仓「设置 → 配置地址」）
 
+Gitee 主地址：
 ```
 https://gitee.com/ckw1983/fq-agent-api/raw/master/my_store.json
 ```
+
+GitHub 独立备用地址（两个仓库各自独立更新，Gitee 挂了也能用）：
+```
+https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_store_gh.json
+```
+> 国内电视/模拟器若直连 `raw.githubusercontent.com` 慢，可用代理前缀：`https://gh-proxy.org/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_store_gh.json`
 
 ```
 my_store.json  (storeHouse：3 个仓库入口)
