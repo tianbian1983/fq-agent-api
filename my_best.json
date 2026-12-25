@@ -1,43 +1,43 @@
 {
   "urls": [
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_01.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_01.json",
       "name": "\u8521\u5bb6 \u80a5\u732b\u7ebf\u8def"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_02.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_02.json",
       "name": "\u8521\u5bb6 \u80a5\u732b\u5907\u7528"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_03.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_03.json",
       "name": "\u8521\u5bb6 \u738b\u5c0f\u4e8c\u7ebf\u8def"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_04.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_04.json",
       "name": "\u8521\u5bb6 \u6478\u9c7c\u5907\u7528"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_05.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_05.json",
       "name": "\u8521\u5bb6 \u738b\u4e8c\u5c0f\u5907\u7528"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_06.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_06.json",
       "name": "\u8521\u5bb6 \u9b54\u90fd+\u8ff7\u4f60\u76f4\u8fde"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_07.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_07.json",
       "name": "\u8521\u5bb6 \u8001\u5218\u5907\u7ebf\u8def"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_08.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_08.json",
       "name": "\u8521\u5bb6 \u5206\u4eab\u8005\u7ebf\u8def"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_09.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_09.json",
       "name": "\u8521\u5bb6 \u9ad8\u5929\u6d41\u4e91\u7ebf\u8def"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_10.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/lines/line_10.json",
       "name": "\u8521\u5bb6 \u9999\u96c5\u6674\u7ebf\u8def"
     }
   ]
