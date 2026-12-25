@@ -1,1 +1,1 @@
-{"sites":[{"key":"ffzy","name":"非凡资源","type":1,"api":"https://cj.ffzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1}]}
+{"sites":[{"key":"mdzy","name":"魔都资源","type":1,"api":"https://www.mdzyapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1},{"key":"mini","name":"迷你资源","type":1,"api":"https://qp.69mini.com/api.php/provide/vod/","searchable":1,"quickSearch":1,"filterable":1}]}
