@@ -17,7 +17,10 @@ stages:
       - step: build@python
         name: sync_lines
         displayName: 自动拉取测活并推送 Gitee
-        pythonVersion: 3.9
+        pythonVersion: 3.8
         commands:
-          - command -v git >/dev/null || yum install -y git
+          - echo "=== CAIJIA SYNC START ==="
+          - python3 --version
+          - git --version
+          - echo "TOKEN_PRESENT=${CAIJIA_GITEE_TOKEN:+yes}"
           - GITEE_TOKEN=${CAIJIA_GITEE_TOKEN} python3 tools/ysc_line_sync.py --update --push --proxy none
