@@ -230,11 +230,13 @@ def main():
     ap.add_argument("--timeout", type=int, default=0, help="单条超时秒数，覆盖配置")
     ap.add_argument("--workers", type=int, default=0, help="并发数，覆盖配置")
     ap.add_argument("--retries", type=int, default=1, help="网络失败重试次数，默认 1")
+    ap.add_argument("--config", default="", help="指定线路配置文件路径（默认 tools/lines_config.json）")
     args = ap.parse_args()
     if not (args.check or args.update):
         args.check = True
 
-    cfg = json.loads(CFG_PATH.read_text(encoding="utf-8"))
+    cfg_path = Path(args.config) if args.config else CFG_PATH
+    cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
     # 本地用绝对路径；Gitee Go 云端自动回退到仓库根目录（tools/ 的上一级）
     repo = Path(cfg.get("repo_dir", ""))
     if not repo.is_dir():
