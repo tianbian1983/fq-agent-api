@@ -48,6 +48,7 @@ function pageCount(d) {
 }
 
 export function __jsEvalReturn() {
+    throw new Error("MDZY_DIAG_MARKER_LOADED");
     return {
         init: function (ctx, extend) {
             // no init work needed
