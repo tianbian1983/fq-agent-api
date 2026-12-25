@@ -28,7 +28,7 @@ jobs:
           from pathlib import Path
           src = Path('my_store.json').read_text(encoding='utf-8')
           dst = src.replace('https://gitee.com/ckw1983/fq-agent-api/raw/master',
-                            'https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master')
+                            'https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master')
           Path('my_store_gh.json').write_text(dst, encoding='utf-8')
           PY
           git config user.name caijia-bot
