@@ -40,13 +40,11 @@ ysc_sync.bat                                :: 一键执行 --update --push
 
 ### 云端定时（Gitee Go，已配好，无需电脑开机）
 
-仓库已提交 `.workflow/CaijiaLineSync.yml`，定时表达式 `0 2 ? * 2` = **每周一凌晨 2:00**，在云端运行 `tools/ysc_line_sync.py --update --push --proxy none`。
+仓库已提交 `.workflow/CaijiaLineSync.yml`，定时表达式 `0 0 2 ? * 2`（6 段：秒 分 时 日 月 周，周 1=周日 / 2=周一）= **每周一凌晨 02:00:00**，在云端运行 `GITEE_TOKEN=${CAIJIA_GITEE_TOKEN} python3 tools/ysc_line_sync.py --update --push --proxy none`。
 
-首次使用需在 Gitee 网页做两步：
-1. 打开 <https://gitee.com/ckw1983/fq-agent-api/gitee_go>，点「开通 Gitee Go」（社区版免费，需绑定手机号）；
-2. 在 Gitee Go「全局参数」新增 `GITEE_TOKEN`，值为你的 Gitee 私人令牌（供云端自动 push 回仓库）。
+Gitee Go 已在网页开通，流水线 `蔡家影视线路自动拉取测活（每周一 02:00）` 显示「解析成功」；Gitee Go「通用变量」已配置 `CAIJIA_GITEE_TOKEN`（因 `GITEE_` 为系统保留前缀，不能自建同名变量），流水线命令再把它映射为脚本读取的 `GITEE_TOKEN`，供云端自动 push 回仓库。
 
-之后无需电脑开机，到点自动拉取测活并更新线路与报告。
+之后无需电脑开机，到点自动拉取测活并更新线路与报告，也可在 Gitee Go「流水线」页手工点「执行」立即测一次。
 
 ### 本地定时（可选兜底）
 
