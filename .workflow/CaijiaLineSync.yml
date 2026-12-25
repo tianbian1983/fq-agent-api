@@ -4,8 +4,8 @@ displayName: 蔡家影视线路自动拉取测活（每周一 02:00）
 
 triggers:
   schedule:
-    # 分钟 小时 日 月 星期（1=周日, 2=周一）；0 2 ? * 2 = 每周一 02:00
-    - cron: '0 2 ? * 2'
+    # 分钟 小时 日 月 星期（1=周日, 2=周一）；0 2 * * 2 = 每周一 02:00
+    - cron: '0 2 * * 2'
 
 stages:
   - stage:
@@ -20,4 +20,4 @@ stages:
         pythonVersion: 3.9
         commands:
           - command -v git >/dev/null || yum install -y git
-          - GITEE_TOKEN=${GITEE_TOKEN} python3 tools/ysc_line_sync.py --update --push --proxy none
+          - GITEE_TOKEN=${CAIJIA_GITEE_TOKEN} python3 tools/ysc_line_sync.py --update --push --proxy none
