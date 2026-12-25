@@ -1,0 +1,23 @@
+version: '1.0'
+name: caijia-line-sync
+displayName: 蔡家影视线路自动拉取测活（每周一 02:00）
+
+triggers:
+  schedule:
+    # 分钟 小时 日 月 星期（1=周日, 2=周一）；0 2 ? * 2 = 每周一 02:00
+    - cron: '0 2 ? * 2'
+
+stages:
+  - stage:
+    name: sync
+    displayName: 拉取测活并更新线路
+    strategy: naturally
+    trigger: auto
+    steps:
+      - step: build@python
+        name: sync_lines
+        displayName: 自动拉取测活并推送 Gitee
+        pythonVersion: 3.9
+        commands:
+          - command -v git >/dev/null || yum install -y git
+          - GITEE_TOKEN=${GITEE_TOKEN} python3 tools/ysc_line_sync.py --update --push --proxy none
