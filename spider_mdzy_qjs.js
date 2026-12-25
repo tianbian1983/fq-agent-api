@@ -17,8 +17,10 @@ function getJson(url) {
             headers: { 'User-Agent': UA },
             timeout: 12000
         });
+        console.log('MDZY_DIAG resp=' + JSON.stringify(resp).slice(0, 300));
         return JSON.parse(readText(resp));
     } catch (e) {
+        console.log('MDZY_DIAG err=' + e + ' url=' + url);
         return {};
     }
 }
