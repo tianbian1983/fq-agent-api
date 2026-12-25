@@ -1,8 +1,8 @@
 {
   "repo_dir": "",
-  "repo_raw_base": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master",
+  "repo_raw_base": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master",
   "live_name": "蔡家直播",
-  "live_url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/caijia_live.txt",
+  "live_url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/caijia_live.txt",
   "epg_url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml",
   "timeout": 12,
   "workers": 8,
@@ -28,7 +28,7 @@
       "name": "蔡家 王二小备用"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json",
       "name": "蔡家 魔都+迷你直连"
     },
     {
@@ -74,7 +74,7 @@
       "name": "蔡家 王二小备用"
     },
     {
-      "url": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json",
       "name": "蔡家 魔都+迷你直连"
     },
     {

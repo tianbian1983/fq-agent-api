@@ -2,15 +2,15 @@
   "storeHouse": [
     {
       "sourceName": "💚 蔡家优选仓🍭直连可用🍭",
-      "sourceUrl": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_best.json"
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_best.json"
     },
     {
       "sourceName": "💛 蔡家聚合仓🍭全网线路🍭",
-      "sourceUrl": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_all.json"
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/my_all.json"
     },
     {
       "sourceName": "💜 蔡家保底仓🍭魔都迷你🍭",
-      "sourceUrl": "https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json"
+      "sourceUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/config_cms.json"
     }
   ]
 }
