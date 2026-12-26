@@ -3537,7 +3537,7 @@
     {
       "name": "\u8521\u5bb6\u76f4\u64ad",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/caijia_live.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/kewen/master/output/china.txt",
       "epg": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml",
       "playerType": 2
     }
