@@ -275,6 +275,7 @@ class DependencyMirrors:
         self.opener = opener
         self.timeout = timeout
         self.cache = {}   # 源 URL -> (本地文件名, 内容 md5)
+        self.origin = {}  # 本地文件名 -> 上游原始 URL（用于解析相对 import / ext）
         self.missing = [] # 未能本地化且本地无缓存的源 URL
         self.reused = 0
 
@@ -311,12 +312,82 @@ class DependencyMirrors:
             print(f"  [依赖下载失败] {url} ({res['status'] or res['err']})，保留原地址")
             return raw_dep_url
         self.cache[url] = (fname, md5_val)
+        self.origin[fname] = url
         return f"{self.public_base}/res/{fname}"
+
+    def _rewrite_relative_ext(self, value, upstream_url: str):
+        """把站点 ext 中的相对文件路径（./js/drpy.js、./lib/token.json 等）本地化。"""
+        import re
+        if isinstance(value, dict):
+            return {k: self._rewrite_relative_ext(v, upstream_url) for k, v in value.items()}
+        if not isinstance(value, str):
+            return value
+        if "$$$" in value:
+            return "$$$".join(self._rewrite_relative_ext(seg, upstream_url) for seg in value.split("$$$"))
+        s = value.strip()
+        if not (s.startswith("./") or s.startswith("../")):
+            return value
+        if any(ch in s for ch in (" ", ",", "|", "{", "?", "\n")):
+            return value
+        ext = os.path.splitext(os.path.basename(urllib.parse.urlsplit(s).path))[1].lower()
+        if ext not in (".js", ".json", ".txt", ".m3u8", ".xml", ".py"):
+            return value
+        abs_u = urllib.parse.urljoin(unwrap_upstream_url(upstream_url), s)
+        if not abs_u.startswith(("http://", "https://")):
+            return value
+        new_url = self.mirror(abs_u, ext if ext != ".py" else ".py")
+        return new_url if new_url.startswith(self.public_base) else value
+
+    def finalize_imports(self):
+        """把镜像 JS 内的相对 import（./mod.js、./模板.js 等）改指向仓库 res/ 镜像，最多 4 轮。"""
+        import re
+        pat = re.compile(r"(?P<pre>(?:from|import)\s*)(?P<q>[\"'])(?P<spec>\.\.?/[^\"']+)(?P=q)")
+        def unesc(s: str) -> str:
+            s = re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s)
+            s = re.sub(r"\\x([0-9a-fA-F]{2})", lambda m: chr(int(m.group(1), 16)), s)
+            return s
+        for _round in range(4):
+            changed = 0
+            for fname, orig_url in list(self.origin.items()):
+                if not fname.endswith(".js"):
+                    continue
+                target = self.res_dir / fname
+                if not target.is_file():
+                    continue
+                text = target.read_text(encoding="utf-8", errors="replace")
+                def repl(m):
+                    nonlocal changed
+                    spec = m.group("spec")
+                    real = unesc(spec)
+                    ext = os.path.splitext(os.path.basename(urllib.parse.urlsplit(real).path))[1].lower()
+                    if ext and ext not in (".js", ".json", ".txt", ".m3u8"):
+                        return m.group(0)
+                    if any(ch in real for ch in (" ", ",", "|", "{", "?")):
+                        return m.group(0)
+                    abs_u = urllib.parse.urljoin(unwrap_upstream_url(orig_url), real)
+                    if not abs_u.startswith(("http://", "https://")):
+                        return m.group(0)
+                    nu = self.mirror(abs_u, ext or ".js")
+                    if not nu.startswith(self.public_base) or nu == m.group(0):
+                        return m.group(0)
+                    changed += 1
+                    return f"{m.group('pre')}{m.group('q')}{nu}{m.group('q')}"
+                new_text = pat.sub(repl, text)
+                if new_text != text:
+                    data = new_text.encode("utf-8")
+                    target.write_bytes(data)
+                    if orig_url in self.cache:
+                        self.cache[orig_url] = (fname, hashlib.md5(data).hexdigest())
+            if not changed:
+                break
 
     def process_config(self, data: dict, upstream_url: str) -> dict:
         base_u = unwrap_upstream_url(upstream_url)
         # 1) 移除境外 DoH（dns.google / cloudflare-dns.com 国内直连不通，会拖死影视仓 DNS 解析）
+        #    同时移除 danmaku 字段：它会触发影视仓下载 ~9MB pvideo 弹幕二进制并初始化弹幕服务，
+        #    电视端表现为「正在初始化本地代理」长时间无响应甚至进不去线路
         data.pop("doh", None)
+        data.pop("danmaku", None)
         # 2) 顶层 spider 爬虫包本地化（保留 ;md5; 但用实际下载内容重算 MD5，防止上游包更新后校验失败）
         sp = data.get("spider")
         if isinstance(sp, str) and sp.strip():
@@ -336,6 +407,8 @@ class DependencyMirrors:
         for site in data.get("sites", []) or []:
             if not isinstance(site, dict):
                 continue
+            if "ext" in site:
+                site["ext"] = self._rewrite_relative_ext(site["ext"], upstream_url)
             api = site.get("api")
             if not isinstance(api, str) or site.get("type") not in (3, 4):
                 continue
@@ -487,6 +560,9 @@ def main():
                 json.dumps(data, ensure_ascii=True, indent=2), encoding="utf-8"
             )
             r["mirror"] = slug_map[r["url"]]
+
+        # 把镜像 JS 里的相对 import / ext 依赖也落到 res/，修复「线路能进但没几个播放源」
+        deps.finalize_imports()
 
         # 重建 my_best.json / my_all.json：只保留测活通过的线路，url 指向本地镜像
         for group, fname in (("best", "my_best.json"), ("all", "my_all.json")):
