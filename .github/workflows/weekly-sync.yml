@@ -26,6 +26,13 @@ jobs:
           python3 tools/ysc_line_sync.py --update --proxy none --config tools/lines_config_github.json
           python3 - <<'PY'
           from pathlib import Path
+          # 从独立 GitHub kewen 仓库同步最新直播源（含 CCTV 自然排序）
+          import urllib.request
+          req = urllib.request.Request(
+              'https://raw.githubusercontent.com/tianbian1983/kewen/master/output/china.txt',
+              headers={'User-Agent': 'caijia-sync'})
+          with urllib.request.urlopen(req, timeout=30) as r:
+              Path('caijia_live.txt').write_bytes(r.read())
           src = Path('my_store.json').read_text(encoding='utf-8')
           dst = src.replace('https://gitee.com/ckw1983/fq-agent-api/raw/master',
                             'https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master')

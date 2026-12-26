@@ -2,3 +2,5 @@
 *.m3u -text
 *.json -text
 *.md -text
+*.js -text
+*.py -text
