@@ -1,0 +1,23 @@
+var rule = {
+    title:'\u91776\u7f51',
+    host:'https://www.ku6.com',
+    homeUrl:'/video/feed?pageNo=0&pageSize=20',
+    url:'/video/feed?subjectId=fyclass&pageNo=fypage',
+    class_name:'\u8d44\u8baf&\u5a31\u4e50&\u641e\u7b11&\u5c11\u513f&\u81ea\u5236\u8282\u76ee&\u5f71\u89c6&\u97f3\u4e50&\u539f\u521b&\u751f\u6d3b&\u6e38\u620f&\u5065\u5eb7&\u6c7d\u8f66&\u65f6\u4e8b',
+    class_url:'69&70&76&73&71&72&74&75&80&93&81&47&149',
+    searchUrl:'',
+    searchable:0,
+    quickSearch:0,
+    headers:{
+        'User-Agent':'MOBILE_UA',
+    },
+    timeout:5000,
+    limit:6,
+    play_parse:true,
+    lazy:'js:if(/detail.html/.test(input)){var vid=input.split("~")[1];var reqUrl="https://news-stream.lsttnews.com/topic/recommend/vinfo?vid="+vid;purl=JSON.parse(request(reqUrl)).data.video.src;input={jx:0,url:purl,parse:0}}else{input={jx:0,url:input,parse:0}}',
+    // lazy:'',
+    推荐:'*',
+    一级:'json:data;title;picPath;publisher;playUrl',
+    二级:'*',
+    搜索:'',
+}

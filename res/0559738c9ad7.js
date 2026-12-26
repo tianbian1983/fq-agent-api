@@ -1,0 +1,26 @@
+var rule = {
+    title:'\u5154\u5c0f\u8d1d',
+    host:'https://www.tuxiaobei.com',
+    homeUrl:'',
+    url:'/list/mip-data?typeId=fyclass&page=fypage&callback=',
+    detailUrl:'/play/fyid',
+    searchUrl:'/search/index?key=**',
+    searchable:2,
+    headers:{
+        'User-Agent':'MOBILE_UA'
+    },
+    timeout:5000,
+    class_url:'2&3&4&25',
+    class_name:'\u513f\u6b4c&\u6545\u4e8b&\u56fd\u5b66&\u542f\u8499',
+    //class_name:'#page-viewport&&ul&&li;.text&&Text;a&&href;/(.*)',
+    cate_exclude:'\u5e94\u7528',
+    推荐:'.pic-list.list-box;.items;.text&&Text;mip-img&&src;.all&&Text;a&&href',
+    double:true,
+    limit:5,
+    play_parse:true,
+    lazy:'js:fetch_params.headers["user-agent"] = IOS_UA;let html=fetch(input,fetch_params);let src = jsp.pdfh(html,"body&&#videoWrap&&video-src");input=src;',
+    // 一级:'json:data.items;name;image;collect_num;category_id+video_id',
+    一级:'json:data.items;name;image;duration_string;video_id',
+    二级:'*',
+    搜索:'.list-con&&.items;.text&&Text;mip-img&&src;.time&&Text;a&&href',
+}

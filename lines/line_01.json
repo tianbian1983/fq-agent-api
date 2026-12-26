@@ -1,6 +1,5 @@
 {
   "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/c8cc7bb5cc66.jar;md5;2e31d0d5a96f6af940d1e9f6d926b169",
-  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "wallpaper": "https://\u6df1\u8272\u58c1\u7eb8.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
   "sites": [

@@ -1,0 +1,25 @@
+var rule = {
+    title:'\u9177\u5947MV',
+    host:'https://www.kuqimv.com',
+    // homeUrl:'/play/',
+    url:'/play/fyclass_fypage.html',
+    searchUrl:'/search.php?key=**&pages=fypage',
+    searchable:2,
+    quickSearch:0,
+    // class_parse:'.main:eq(1)&&li;a&&Text;a&&href;.*/(\\d+)_1.html',
+    // class_parse:'.lei_class&&a;a&&Text;a&&href;.*/(\\d+)_1.html',
+    class_name:'\u534e\u8bed\u9ad8\u6e05&\u65e5\u97e9\u7cbe\u9009&\u6b27\u7f8eMV&\u9ad8\u6e05\u73b0\u573a&\u5f71\u89c6MV&\u591c\u5e97\u89c6\u9891&\u8f66\u6a21\u89c6\u9891&\u70ed\u821e\u89c6\u9891&\u7f8e\u5973\u5199\u771f&\u7f8e\u5973\u6253\u789f',
+    class_url:'1&2&3&4&5&6&7&8&9&10',
+    headers:{
+        'User-Agent':'MOBILE_UA'
+    },
+    timeout:5000,
+    play_parse:true,
+    lazy:'',
+    limit:6,
+    double:false,
+    推荐:'*',
+    一级:'js:var d=[];pdfh=jsp.pdfh;pdfa=jsp.pdfa;pd=jsp.pd;var html=request(input);let list=pdfa(html,".mv_list&&li");list.forEach((it)=>{d.push({title:pdfh(it,".name&&Text"),desc:"\u1f3a4"+pdfh(it,".singer&&Text")+"\uff5c"+pdfh(it,".time&&Text"),pic_url:pd(it,"img&&src"),url:pd(it,"a&&href"),})});setResult(d);',
+    二级:'*',
+    搜索:'.video_list&&li;a&&title;;.singer&&Text;a&&href;.t_03:eq(1)&&Text',
+}

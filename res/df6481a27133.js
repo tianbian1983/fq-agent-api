@@ -1,0 +1,25 @@
+muban.短视2.二级.img = '.lazy&&data-src';
+muban.短视2.二级.tab_text = 'body--i--span&&Text';
+var rule={
+    title:'18\u54c8',
+    模板:'\u77ed\u89c62',
+    host:'https://sk100.tv',
+    detailUrl:'/voddetail/fyid.html',
+	class_name:'\u7535\u5f71&\u7535\u89c6\u5267&\u7efc\u827a&\u52a8\u6f2b&\u723d\u6587\u77ed\u5267',
+    class_url:'1&2&4&3&33',
+    lazy:`js:
+        var html = JSON.parse(request(input).match(/r player_.*?=(.*?)</)[1]);
+        var url = html.url;
+        if (html.encrypt == '1') {
+            url = unescape(url)
+        } else if (html.encrypt == '2') {
+            url = unescape(base64Decode(url))
+        }
+        if (/m3u8|mp4/.test(url)) {
+            input = url
+        } else {
+            input
+        }
+    `,
+    推荐:'.public-list-box;a&&title;.lazy&&data-src;.public-list-prb&&Text;a&&href',
+}

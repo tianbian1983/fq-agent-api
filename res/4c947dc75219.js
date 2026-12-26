@@ -1,14 +1,14 @@
 import cheerio from "assets://js/lib/cheerio.min.js";
 import "assets://js/lib/crypto-js.js";
-import "./jsencrypt.js";
-import "./node-rsa.js";
-import "./pako.min.js";
-import 模板 from "./\u6a21\u677f.js";
+import "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6fc405b0b425.js";
+import "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/0691ee83977d.js";
+import "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6f3227b52241.js";
+import 模板 from "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/1354fb5c0adf.js";
 import {
     gbkTool
-} from "./gbk.js";
-import "./json5.js";
-import "./jinja.js";
+} from "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/c3de71bb4d66.js";
+import "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/3c452d578b98.js";
+import "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/9f9cb5b70064.js";
 const _jinja2 = cheerio.jinja2;
 cheerio.jinja2 = function(template, obj) {
     try {

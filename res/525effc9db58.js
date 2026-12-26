@@ -1,0 +1,27 @@
+var rule = {
+    title: '\u516d\u6708\u542c\u4e66',
+    host: 'http://m.6yueting.com',
+    url: '/ys/fyclass/o2/pfypage',
+    searchUrl: '/search/index/search?content=**&type=1&pageNum=fypage&pageSize=40',
+    searchable: 2,
+    quickSearch: 0,
+    filterable:0,//是否启用分类筛选,
+    headers:{'User-Agent':'MOBILE_UA'},
+    class_name:'\u5168\u90e8\u5206\u7c7b&\u7384\u5e7b\u5947\u5e7b&\u4fee\u771f\u6b66\u4fa0&\u6050\u6016\u7075\u5f02&\u53e4\u4eca\u8a00\u60c5&\u90fd\u5e02\u8a00\u60c5&\u7a7f\u8d8a\u91cd\u751f&\u7ca4\u8bed\u53e4\u4ed4&\u7f51\u6e38\u5c0f\u8bf4&\u901a\u4fd7\u6587\u5b66&\u5386\u53f2\u7eaa\u5b9e&\u519b\u4e8b&\u60ac\u7591\u63a8\u7406&ebc5\u7cfb\u5217&\u5b98\u573a\u5546\u6218&\u513f\u7ae5\u8bfb\u7269&\u5e7f\u64ad\u5267&\u5916\u6587\u539f\u7248&\u8bc4\u4e66\u5927\u5168&\u76f8\u58f0\u5c0f\u54c1&\u767e\u5bb6\u8bb2\u575b&\u5065\u5eb7\u517b\u751f&\u6559\u6750&\u671f\u520a\u5934\u6761&\u620f\u66f2&\u8131\u53e3\u79c0',
+    class_url:'t0&t1&t2&t3&t4&t28&t5&t6&t7&t11&t12&t13&t14&t18&t15&t16&t17&t22&t8&t9&t10&t20&t21&t23&t24&t27',
+    play_parse:true,
+    lazy:'',
+    limit:6,
+    图片来源:'@Referer=http://m.6yueting.com/@User-Agent=MOBILE_UA',
+    推荐:'*',
+    一级: '.list-wrapper&&.item-link;h2--span&&Text;img&&src;.status&&Text;a&&href',
+    二级:{
+        "title":".book-title&&Text;.text:eq(0)&&Text",
+        "img":".img&&src",
+        "desc":".text:eq(3)&&Text;;;.text:eq(1)&&Text;.text:eq(2)&&Text",
+        "content":".book-intro&&Text",
+        "tabs":".operate-bar&&.total-num",
+        "lists":".book-list:eq(#id)&&.list-item"
+    },
+    搜索:'js:let d=[];let MY_HOME="http://m.6yueting.com";let html=request(input);html=JSON.parse(html);let list=html.data.content;list.forEach(function(it){d.push({title:it.name.replace(/<.*?>/g,""),img:"http://img.6yueting.com:20001/"+it.coverUrlLocal,url:MY_HOME+"/list/"+it.code,desc:it.cdate,content:it.descXx.replace(/&nbsp;/g,"")})});setResult(d);',
+}

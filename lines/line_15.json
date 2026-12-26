@@ -26,35 +26,35 @@
       "name": "\u8c46\u74e3[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/drpy.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/7fbf76334034.js"
     },
     {
       "key": "drpy_js_\u5947\u73cd\u5f02\u517d",
       "name": "\u5947\u73cd\u5f02\u517d[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u5947\u73cd\u5f02\u517d.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/294f2752c972.js"
     },
     {
       "key": "drpy_js_\u4f18\u9177",
       "name": "\u4f18\u9177[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u4f18\u9177.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/e2b45255b3cb.js"
     },
     {
       "key": "drpy_js_\u817e\u4e91\u9a7e\u96fe",
       "name": "\u817e\u4e91\u9a7e\u96fe[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u817e\u4e91\u9a7e\u96fe.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/f2715d9f5955.js"
     },
     {
       "key": "drpy_js_\u767e\u5fd9\u65e0\u679c",
       "name": "\u767e\u5fd9\u65e0\u679c[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u767e\u5fd9\u65e0\u679c.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/07b1710eaca8.js"
     },
     {
       "key": "push_agent",
@@ -158,7 +158,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./biliext/Bili.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/a3058c050781.json"
     },
     {
       "key": "csp_Bili\u5e7c\u513f",
@@ -168,7 +168,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/\u5e7c\u513f\u4e50\u56ed.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/e0762b0bcb27.json"
     },
     {
       "key": "csp_Bili\u5c11\u513f",
@@ -178,7 +178,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/\u5c11\u513f\u6559\u80b2.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/64c3acad7f87.json"
     },
     {
       "key": "csp_Bili\u5c0f\u5b66",
@@ -188,7 +188,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/\u5c0f\u5b66\u8bfe\u5802.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/7221abb42b84.json"
     },
     {
       "key": "csp_Bili\u521d\u4e2d",
@@ -198,7 +198,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/\u521d\u4e2d\u8bfe\u5802.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/eea1ff8a42c0.json"
     },
     {
       "key": "csp_Bili\u9ad8\u4e2d",
@@ -208,7 +208,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./biliext/\u9ad8\u4e2d\u8bfe\u5802.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/dc112d4bb4dc.json"
     },
     {
       "key": "JS\u54d4\u54e9\u76f4\u64ad",
@@ -218,7 +218,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./dr_py/js/\u54d4\u54e9\u76f4\u64ad.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/703188824878.js"
     },
     {
       "key": "csp_XYQHiker_\u620f\u66f2\u591a\u591a",
@@ -228,7 +228,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u620f\u66f2\u591a\u591a.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/2af8e1028607.json"
     },
     {
       "key": "csp_XYQHiker_\u5154\u5c0f\u8d1d",
@@ -238,7 +238,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u5154\u5c0f\u8d1d.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6584004bffbb.json"
     },
     {
       "key": "csp_XYQHiker_\u5154\u5c0f\u8d1d2",
@@ -248,7 +248,7 @@
       "searchable": 0,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u5154\u5c0f\u8d1d2.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/cefd1a1ff29c.json"
     },
     {
       "key": "csp_XYQHiker_\u64ad\u89c6\u7ae5\u8da3",
@@ -258,7 +258,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./XYQHiker/\u64ad\u89c6\u7ae5\u8da3.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/9d3701c9185b.json"
     },
     {
       "key": "csp_XYQHiker_\u98ce\u94c3\u52a8\u6f2b",
@@ -268,7 +268,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u98ce\u94c3\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/92926504e2cb.json"
     },
     {
       "key": "csp_XYQHiker_\u6a31\u82b1\u52a8\u6f2b",
@@ -278,7 +278,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u6a31\u82b1\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/145c637e148f.json"
     },
     {
       "key": "csp_XYQHiker_\u53bb\u770b\u5427\u52a8\u6f2b",
@@ -288,7 +288,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u53bb\u770b\u5427\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/cf6bc5eef31e.json"
     },
     {
       "key": "csp_XYQHiker_\u55f7\u545c\u52a8\u6f2b",
@@ -298,7 +298,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u55f7\u545c\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/22024316f705.json"
     },
     {
       "key": "csp_XYQHiker_\u52a8\u6f2b\u5df4\u58eb",
@@ -308,7 +308,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u52a8\u6f2b\u5df4\u58eb.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/c6eaab3c6d7e.json"
     },
     {
       "key": "csp_XYQHiker_\u8def\u6f2b\u6f2b",
@@ -318,7 +318,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u8def\u6f2b\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/8b85a32290ab.json"
     },
     {
       "key": "csp_XYQHiker_\u756a\u8336\u52a8\u6f2b",
@@ -328,7 +328,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u756a\u8336\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/974e055daf0e.json"
     },
     {
       "key": "csp_XYQHiker_age\u52a8\u6f2b",
@@ -338,7 +338,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/age\u52a8\u6f2b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/f1befac4b9c9.json"
     },
     {
       "key": "csp_XYQHiker_\u77ed\u5267\u4e94\u4e94",
@@ -348,7 +348,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u77ed\u5267\u4e94\u4e94.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/b89600cc1fea.json"
     },
     {
       "key": "csp_XYQHiker_\u519c\u6c11\u5f71\u89c6",
@@ -358,7 +358,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u519c\u6c11\u5f71\u89c6.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/0a8b97926f71.json"
     },
     {
       "key": "csp_XYQHiker_\u9a9a\u706b\u7535\u5f71VIP",
@@ -368,7 +368,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u9a9a\u706b\u7535\u5f71VIP.json",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/56c56500afc6.json",
       "click": "document.getElementsByClassName(\"play_btn\")[0].click()"
     },
     {
@@ -379,7 +379,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u7231\u770b\u7535\u5f71.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/64807a0fbe45.json"
     },
     {
       "key": "csp_XYQHiker_\u4f4e\u7aef\u5f71\u89c6",
@@ -389,7 +389,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u4f4e\u7aef\u5f71\u89c6.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/ba7be1dbf701.json"
     },
     {
       "key": "csp_XYQHiker_\u770b\u5f71\u7f51",
@@ -399,7 +399,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u770b\u5f71\u7f51.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/7ac2da97dc24.json"
     },
     {
       "key": "csp_XYQHiker_\u597d\u5f71\u5feb\u770b",
@@ -409,14 +409,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./XYQHiker/\u597d\u5f71\u5feb\u770b.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/08163a14f575.json"
     },
     {
       "key": "drpy_js_\u91d1\u724c",
       "name": "\u91d1\u724c\u5f71\u89c6[js]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u91d1\u724c\u5f71\u89c6.js"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/26ac0719107d.js"
     },
     {
       "key": "\u67da\u5b50\u8d44\u6e90",
@@ -469,7 +469,7 @@
       "name": "\u864e\u7259\u76f4\u64ad(JS)",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
-      "ext": "./dr_py/js/\u864e\u7259\u76f4\u64ad.js",
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/e8582d3c384f.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
@@ -482,7 +482,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./XYQHiker/\u864e\u7259\u76f4\u64ad.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/724f3a9b96e4.json"
     },
     {
       "key": "csp_XYQHiker_\u6597\u9c7c\u76f4\u64ad",
@@ -492,7 +492,7 @@
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
-      "ext": "./XYQHiker/\u6597\u9c7c\u76f4\u64ad.json"
+      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/ed1a563cbea3.json"
     },
     {
       "key": "csp_Djuu",

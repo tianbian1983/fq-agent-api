@@ -1,0 +1,50 @@
+var rule = {
+    title:'\u76f8\u58f0\u968f\u8eab\u542c',
+    host:'https://www.xsmp3.com',
+    // url:'/fyclass/fypage.html',
+    url:'/fyfilter/fypage.html',
+    filterable:1,//是否启用分类筛选,
+    filter_url:'{{fl.cateId}}',
+    filter:{
+        "gdg":[{"key":"cateId","name":"\u5206\u7c7b","value":[{"n":"\u5168\u90e8","v":"gdg"},{"n":"\u90ed\u5fb7\u7eb2\u5355\u53e3","v":"gdg-dk"},{"n":"\u90ed\u5fb7\u7eb2\u4e8e\u8c26","v":"gdg-yq"},{"n":"\u90ed\u5fb7\u7eb2\u5f20\u6587\u987a","v":"gdg-zws"},{"n":"\u90ed\u5fb7\u7eb2\u674e\u83c1","v":"gdg-lj"},{"n":"\u90ed\u5fb7\u7eb2\u5f90\u5fb7\u4eae","v":"gdg-xdl"},{"n":"\u90ed\u5fb7\u7eb2\u4f55\u4e91\u4f1f","v":"gdg-hyw"},{"n":"\u90ed\u5fb7\u7eb2\u66f9\u4e91\u91d1","v":"gdg-cyj"},{"n":"\u90ed\u5fb7\u7eb2\u738b\u73a5\u6ce2","v":"gdg-wyb"},{"n":"\u90ed\u5fb7\u7eb2\u738b\u6587\u6797","v":"gdg-wwl"}]}],
+        "dys":[{"key":"cateId","name":"\u5206\u7c7b","value":[{"n":"\u5168\u90e8","v":"dys"},{"n":"\u5fb7\u4e91\u793e\u7cbe\u9009","v":"dys-jx"},{"n":"\u9ad8\u5cf0\u76f8\u58f0\u5168\u96c6","v":"dys-gf"},{"n":"\u5cb3\u4e91\u9e4f\u76f8\u58f0\u5168\u96c6","v":"dys-yyp"},{"n":"\u90ed\u9e92\u9e9f\u76f8\u58f0\u5168\u96c6","v":"dys-gql"},{"n":"\u5f20\u9e64\u4f26\u76f8\u58f0\u5168\u96c6","v":"dys-zhl"},{"n":"\u5b5f\u9e64\u5802\u76f8\u58f0\u5168\u96c6","v":"dys-mht"},{"n":"\u5f90\u5fb7\u4eae\u738b\u6587\u6797","v":"xdl-wwl"},{"n":"\u4f55\u4e91\u4f1f\u674e\u83c1","v":"hyw-lj"},{"n":"\u66f9\u4e91\u91d1\u5218\u4e91\u5929","v":"cyj-lyt"}]}]
+    },
+    filter_def:{
+        gdg:{cateId:'gdg'},
+        dys:{cateId:'dys'},
+        xsxsl:{cateId:'xsxsl'},
+        qqs:{cateId:'qqs'},
+        msl:{cateId:'msl'},
+        hbl:{cateId:'hbl'},
+        lbr:{cateId:'lbr'},
+        mj:{cateId:'mj'},
+        hyw:{cateId:'hyw'},
+        ssj:{cateId:'ssj'},
+        jk:{cateId:'jk'},
+        mzm:{cateId:'mzm'},
+        yzh:{cateId:'yzh'},
+        swm:{cateId:'swm'}
+    },
+    searchUrl:'/so/**_fypage.html',
+    searchable:2,
+    quickSearch:0,
+    headers:{
+        'User-Agent':'MOBILE_UA'
+    },
+    timeout:5000,
+    class_parse: '.list-navi&&li;a&&Text;a&&href;/(\\w+).html',
+    play_parse:true,
+    lazy:'js:input={jx:0,url:input,parse:0}',
+    limit:6,
+    推荐:'*',
+    一级:'#post_list_box&&li;h2&&Text;img&&src;.f_r&&span:eq(3)&&Text;a&&href',
+    二级:{
+        title:'h1&&Text;.view&&Text',
+        img:'img&&src',
+        desc:'.view&&Text;;;.lmname&&Text;.author&&Text',
+        content:'.jAsrPyf4&&p:eq(1)&&Text',
+        // tabs:'js:TABS=["\u76f8\u58f0\u968f\u8eab\u542c"]',
+        lists:'js:var VideoListJson;VideoListJson=eval(html.split("audio: ")[1].split("}\)")[0]);let list1=[];VideoListJson.forEach(function(it){list1.push(it.name.strip()+"$https:"+it.url)});LISTS=[list1];',
+    },
+    搜索: '*',
+}
