@@ -8,20 +8,8 @@
   "workers": 8,
   "best": [
     {
-      "url": "http://肥猫.net/",
-      "name": "蔡家 肥猫线路"
-    },
-    {
-      "url": "http://hello.肥猫.net/",
-      "name": "蔡家 肥猫备用"
-    },
-    {
       "url": "http://tvbox.王二小放牛娃.top",
       "name": "蔡家 王小二线路"
-    },
-    {
-      "url": "http://fish.y456y.com",
-      "name": "蔡家 摸鱼备用"
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -38,14 +26,6 @@
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json",
       "name": "蔡家 分享者线路"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "name": "蔡家 高天流云线路"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "name": "蔡家 香雅晴线路"
     }
   ],
   "all": [

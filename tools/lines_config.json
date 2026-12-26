@@ -1,27 +1,15 @@
 {
-  "repo_dir": "",
+  "repo_dir": "D://ai//fq-agent//gitee-repo",
   "repo_raw_base": "https://gitee.com/ckw1983/fq-agent-api/raw/master",
   "live_name": "蔡家直播",
-  "live_url": "https://gitee.com/ckw1983/fq-agent-api/raw/master/caijia_live.txt",
+  "live_url": "https://gitee.com/ckw1983/kewen/raw/master/output/china.txt",
   "epg_url": "https://cdn.jsdelivr.net/gh/fanmingming/live@main/e.xml",
   "timeout": 12,
   "workers": 8,
   "best": [
     {
-      "url": "http://肥猫.net/",
-      "name": "蔡家 肥猫线路"
-    },
-    {
-      "url": "http://hello.肥猫.net/",
-      "name": "蔡家 肥猫备用"
-    },
-    {
       "url": "http://tvbox.王二小放牛娃.top",
       "name": "蔡家 王小二线路"
-    },
-    {
-      "url": "http://fish.y456y.com",
-      "name": "蔡家 摸鱼备用"
     },
     {
       "url": "https://9280.kstore.vip/newwex.json",
@@ -38,14 +26,6 @@
     {
       "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/001.json",
       "name": "蔡家 分享者线路"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
-      "name": "蔡家 高天流云线路"
-    },
-    {
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "name": "蔡家 香雅晴线路"
     }
   ],
   "all": [
