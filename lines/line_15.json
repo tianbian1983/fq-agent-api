@@ -1,6 +1,6 @@
 {
   "wallpaper": "https://wp.upx8.com/api.php",
-  "spider": "./custom_spider.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/470a0338a716.jar;md5;eed040a6247f375adbff7ec181f8e0d6",
   "lives": [
     {
       "name": "\u8521\u5bb6\u76f4\u64ad",
@@ -25,35 +25,35 @@
       "key": "drpy_js_\u8c46\u74e3",
       "name": "\u8c46\u74e3[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/drpy.js"
     },
     {
       "key": "drpy_js_\u5947\u73cd\u5f02\u517d",
       "name": "\u5947\u73cd\u5f02\u517d[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u5947\u73cd\u5f02\u517d.js"
     },
     {
       "key": "drpy_js_\u4f18\u9177",
       "name": "\u4f18\u9177[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u4f18\u9177.js"
     },
     {
       "key": "drpy_js_\u817e\u4e91\u9a7e\u96fe",
       "name": "\u817e\u4e91\u9a7e\u96fe[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u817e\u4e91\u9a7e\u96fe.js"
     },
     {
       "key": "drpy_js_\u767e\u5fd9\u65e0\u679c",
       "name": "\u767e\u5fd9\u65e0\u679c[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u767e\u5fd9\u65e0\u679c.js"
     },
     {
@@ -214,7 +214,7 @@
       "key": "JS\u54d4\u54e9\u76f4\u64ad",
       "name": "\u54d4\u54e9\u76f4\u64ad[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1,
@@ -415,7 +415,7 @@
       "key": "drpy_js_\u91d1\u724c",
       "name": "\u91d1\u724c\u5f71\u89c6[js]",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u91d1\u724c\u5f71\u89c6.js"
     },
     {
@@ -468,7 +468,7 @@
       "key": "DRJS_\u864e\u7259",
       "name": "\u864e\u7259\u76f4\u64ad(JS)",
       "type": 3,
-      "api": "./dr_py/libs/drpy2.min.js",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tianbian1983/fq-agent-api/master/res/6221f645ce8c.js",
       "ext": "./dr_py/js/\u864e\u7259\u76f4\u64ad.js",
       "searchable": 0,
       "quickSearch": 0,
